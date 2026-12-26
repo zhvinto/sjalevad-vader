@@ -5,15 +5,15 @@
     <link>https://www.smhi.se/vader</link>
     <description>Temperatur just nu och i morgon kl. 12.00 samt nederbörd. Prognos från SMHI.</description>
     <language>sv-se</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:51:48 +0000</lastBuildDate>
     <item>
-      <title>❄️ Idag – -0.3 °C</title>
-      <description>Lätt snöfall</description>
+      <title>🌨️ Idag – 1.2 °C</title>
+      <description>Snöblandat regn</description>
       <guid isPermaLink="false">sjalevad-idag-2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 17:00:00 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>🌧️ Imorgon – 3.5 °C</title>
+      <title>🌧️ Imorgon – 3.1 °C</title>
       <description>Regn</description>
       <guid isPermaLink="false">sjalevad-imorgon-2026-12-26</guid>
       <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
